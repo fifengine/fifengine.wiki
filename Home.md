@@ -1,4 +1,4 @@
-Welcome to the fifengine wiki!  Over the next few months we will slowly be migrating our [current wiki](http://wiki.fifengine.net) to [Github](https://github.com).  This is where you will find all the info you need to work on and/or with fife!
+Welcome to the fifengine wiki!  Over the next few months we will slowly be migrating our [current wiki](http://wiki.fifengine.net) to [Github](https://github.com/fifengine/fifengine/wiki).  This is where you will find all the info you need to work on and/or with fife!
 
 #### Guides
 
