@@ -1,11 +1,6 @@
 ## Introduction
 
-This article describes all the features the engine currently supports.
-Features are organized into categories for easy reference. As we continue to
-add features to FIFE we will update this article to keep it up to date. Note
-that because a feature is listed here does not mean that feature is 100% bug
-free. You may from time to time stumble upon a bug. Please file any bugs you
-find using the [Bug Report](Bug_Report) page for reference.
+This article describes all the features the engine currently supports. Features are organized into categories for easy reference. As we continue to add features to FIFE we will update this article to keep it up to date. Note that because a feature is listed here does not mean that feature is 100% bug free. You may from time to time stumble upon a bug. Please file any bugs you find using the [fife issues](https://github.com/fifengine/fifengine/issues) page.
 
 ## Audio
 
@@ -57,7 +52,7 @@ Support for following font formats:
 ## Graphical User Interface
 
   * Ingame console with support for executing Python code / scripts
-  * Fully customizable GUIs via our Python wrapper (Pychan) for the [http://guichan.sourceforge.net/ guichan] user interface library
+  * Fully customizable GUIs via our Python wrapper (Pychan) for the [fifechan](https://github.com/fifengine/fifechan) user interface library
     * Layouts can be stored in XML files
     * Skinable
 
@@ -65,7 +60,7 @@ Support for following font formats:
 
 ### General
 
-  * Support for all formats implemented by SDL_image [http://www.libsdl.org/projects/SDL_image/]
+  * Support for all formats implemented by [SDL_image](http://www.libsdl.org/projects/SDL_image/)
   * Color key support
   * Take ingame screenshots via hotkey
   * Pooling of image resources, resulting enhanced performance and reduced memory consumption
@@ -96,7 +91,7 @@ Support for following font formats:
 
 ## Scripting
 
-  * [http://www.python.org/ Python]-based scripting system (out of the box)
+  * [Python](http://www.python.org/) based scripting system (out of the box)
   * Scripts be can executed from the console
 
 ## Renderer
@@ -138,4 +133,3 @@ Support for following font formats:
   * Support for reading files on platforms with different byte orders
   * Read support for ZIP archives
   * Lazy loading of files for decreased load times
-
