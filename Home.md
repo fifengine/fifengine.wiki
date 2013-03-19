@@ -4,4 +4,4 @@ Interested in fife and want to help out?  Check out the [[Contributing]] article
 
 #### Guides
 
-*  [[git]]
+*  [[git|Working with git]]
