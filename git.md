@@ -1,5 +1,7 @@
 Need help with [[Github]]? Make sure to check the great [Github help center]!
 
+Check out some very good git documentation here (including a cheat sheet): http://git-scm.com/docs
+
 ## Basic git
 
 ##### Setting up your git environment
