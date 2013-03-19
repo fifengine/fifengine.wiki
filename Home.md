@@ -13,7 +13,7 @@ Welcome to the fifengine (fife for short) wiki!  Over the next few months we wil
 * [[Engine Documentation|Engine_Documentation]]
 * [[Developer Guidelines|Developer_Guidelines]]
 
-#### Contributing
+#### Contributing (we need more contributors!)
 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
 
