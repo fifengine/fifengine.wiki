@@ -2,38 +2,43 @@ Need help with [[Github]]? Make sure to check the great [Github help center]!
 
 ## Basic git
 
-##### Clone remote repository with URL https://github.com/unknown-horizons/unknown-horizons.git in the folder `/home/wally/` on your machine
+##### Setting up your git environment
 
-A folder `unknown-horizons/` will be created at that location:
+The first thing you should do when you first start running git is to set up some local variables.  Your name and email are very important as they will be part of every commit you make!
 
-  `user@pc: ~$  git clone https://github.com/unknown-horizons/unknown-horizons.git /home/wally/`
+```
+git config --global user.name "Your Name"
+git config --global user.email your.email@gmail.com
+```
 
-##### Update your local repository clone (execute in this folder *unknown-horizons/*)
+##### Clone remote repository
 
-  `user@pc: unknown-horizons$  git pull`
+To clone the fifengine repo with URL https://github.com/fifengine/fifengine.git in a specific directory on your machine
+
+  `user@pc: ~$  git clone https://github.com/fifengine/fifengine.git /path/to/your/projects/`
+
+A folder `fifengine/` will be created at that location.
+  
+
+##### Update your local repository clone (execute in this folder *fifengine/*)
+
+  `user@pc: fifengine$  git pull`
 
 
 ## Commit and Push
 
-Note a difference to what you might know from svn:
-On git, users locally **commit** their changes to their working copy
-and if they are happy with the outcome, they share these commits
-by **push**ing them to the remote server.
+Note a difference to what you might know from svn.  On git, users locally **commit** their changes to their working copy and if they are happy with the outcome, they share these commits by **push**ing them to the remote server.
 
-You need to either commit every change you did to your clone
-or select the files you want to update with the commit.
-This is, amongst others, done with
-  `git add`.
+You need to either commit every change you did to your clone or select the files you want to update with the commit. This is, amongst others, done with `git add`.
 
-##### Add the changes in the two files gui.py / ingamegui.py, move the index (of a file without changes) and remove a file as well:
+##### Add the changes in the two files export.h / module.h, move the index (of a file without changes) and remove a file as well:
   ```
-  user@pc: unknown-horizons$  git add horizons/gui/gui.py horizons/gui/ingamegui.py
-  user@pc: unknown-horizons$  git mv xml/widget.xml new_folder/test.xml
-  user@pc: unknown-horizons$  git rm content/gui/icons/foo.png
+  user@pc: fifengine$  git add engine/core/export.h engine/core/modules.h
+  user@pc: fifengine$  git mv somefile.cpp newfile.cpp
+  user@pc: fifengine$  git rm somefile.h
   ```
 
-`git rm` also removes your local copy of that file!
-You can use the flag `-- cached` to prevent this.
+`git rm` also removes your local copy of that file!  You can use the flag `-- cached` to prevent this.
 
 Now you can use `git status` to check of everything fits what you want to commit.
 
@@ -41,55 +46,47 @@ Now you can use `git status` to check of everything fits what you want to commit
 If so, run
   `git commit`
 
-and $EDITOR opens up, asking you for a commit message.
-When you save this file (and it's not empty), the commit is executed.
+and `$EDITOR` opens up, asking you for a commit message.  When you save this file (and it's not empty), the commit is executed.
 
 GitHub has a [blog post] (https://github.com/blog/926-shiny-new-commit-styles) about commit message guidelines, linking to [this very helpful resource] (http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html). Check them out!
 
-After that, you can push your changes to the remote repository with
-  `git push origin foo`
-
-if you worked on the branch *foo*. Normally you will use 
-  `git push origin master`.
+After that, you can push your changes to the remote repository with `git push origin foo` if you worked on the branch *foo*. Normally you will use `git push origin master`.
 
 
 ## Undo
 
-##### edit your most recent, local commit
+##### Edit your most recent, local commit
 
-Just work like you would do with your regular next commit (edit files, git add and so on).
-When you're done, type
-  `git commit --am`
-and edit the old commit message to fit the appended additions as well.
+Just work like you would do with your regular next commit (edit files, git add and so on).  When you're done, type `git commit --am` and edit the old commit message to fit the appended additions as well.
 
 This should only be used if you are sure that nobody worked on anything in the meantime!
 
-##### the most recent pushed commit
+##### Move to the most recent pushed commit
   `git reset --hard HEAD~1`
 
-##### commits in general
+##### Moving to any commit in general
 
-Browse **git log** for the ID of the last commit you want to keep, removing every newer change.
-Then (with that ID) use
+Browse **git log** for the ID of the last commit you want to keep, removing every newer change. Then (with that ID) use
 
   `git reset --hard VERYLONGCOMMITSHA1`
 
-**Handle with care!** Most of the time `git revert` is what you are looking for.
-It does a better job in reverting pushed commits (the two commits will be kept in the project history).
+**Handle with care!** Most of the time `git revert` is what you are looking for.  It does a better job in reverting pushed commits (the two commits will be kept in the project history).
 
 [Read more here] (http://stackoverflow.com/questions/1338728/how-to-delete-a-git-commit)
 
 
 ## Branches and Merging
 
-Branches are what makes git awesome!
-They are easy, fast and incredibly useful for distributed development.
+Branches are what makes git awesome! They are easy, fast and incredibly useful for distributed development.
 
 ##### Check which branch you are currently on, show all available branches
   `git branch`
 
 ##### Change to another branch
   `git checkout origin/development`
+  
+##### Track a remote branch
+  `git branch -t development origin/development`
 
 ##### Create new branch named **foo**
   `git checkout -b foo`
@@ -102,16 +99,14 @@ If the branch was not yet merged, use -D instead of -d.
 ##### Try to merge the branch **foo** into your current branch
   `git pull . foo`
 
-Note that this will create conflict markers in each file where auto-merging is not possible.
-You will need to resolve these conflicts manually -- there are several tools to do so, see *git mergetool*.
-When ready, you need to commit the resolved files.
-The commit message will automatically indicate what kind of conflicts we had.
+Note that this will create conflict markers in each file where auto-merging is not possible.  You will need to resolve these conflicts manually -- there are several tools to do so, see *git mergetool*.
+
+When ready, you need to commit the resolved files.  The commit message will automatically indicate what kind of conflicts we had.
 
 
 ## Patches and Diffs
 
-If you are familiar enough with git, you may of course also customize the options given to the following.
-This is by all means only a recommendation and no rule to strictly follow.
+If you are familiar enough with git, you may of course also customize the options given to the following.  This is by all means only a recommendation and no rule to strictly follow.
 
 ##### Generate files containing the two most recent commits
 After committing all your changes to a freshly-pulled repo, use
@@ -124,11 +119,9 @@ Applying such a file called *0001-user.patch* is done using
 
   `git am 0001-user.patch`
 
-Note that the Unix tool `patch` does not need to support patch file renaming,
-so git am is the preferred way to apply patches.  Useful flags might be **--resolve**.
+Note that the Unix tool `patch` does not need to support patch file renaming, so git am is the preferred way to apply patches.  Useful flags might be **--resolve**.
 
-**-M -B** handles renaming correctly to create smaller patch files, but this will then
-only be recognized by git (no unified patch anymore).
+**-M -B** handles renaming correctly to create smaller patch files, but this will then only be recognized by git (no unified patch anymore).
 
 
 ## Committing patches of other authors
@@ -137,13 +130,9 @@ To correctly display who did what in our history, please use the following flags
 
   `git commit --author "Author Name <email@example.com>"`
 
-If you already committed the files and now remembered you need to fix the author,
-use `git commit` **--amend** and proceed as above. This will edit the newest commit
-instead of creating a new one.
+If you already committed the files and now remembered you need to fix the author, use `git commit` **--amend** and proceed as above. This will edit the newest commit instead of creating a new one.
 
-This is especially important for artists, who otherwise might not get proper credits.
-Ask them under which name and address they'd like to appear, then use that name
-**consistently** as *Author Name*.
+This is especially important for artists, who otherwise might not get proper credits.  Ask them under which name and address they'd like to appear, then use that name **consistently** as *Author Name*.
 
 
 ## Bughunting and History
@@ -165,9 +154,7 @@ Start with
   `git bisect good <tag/SHA where everything works>` and 
   `git bisect bad <tag/SHA where bug occurs>`
 
-Then continue to run the bisection with either entering `git bisect good`
-if the bug does not show up or `git bisect bad` if it does. Repeating that,
-you will be presented a suspicious commit in the end: investigate there!
+Then continue to run the bisection with either entering `git bisect good` if the bug does not show up or `git bisect bad` if it does. Repeating that, you will be presented a suspicious commit in the end: investigate there!
 
 
 [Github help center]: https://help.github.com/
