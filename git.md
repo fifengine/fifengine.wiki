@@ -1,4 +1,4 @@
-Need help with [[Github]]? Make sure to check the great [Github help center]!
+Need help with [Github](https://help.github.com)? Make sure to check the great [Github help center]!
 
 Check out some very good git documentation here (including a cheat sheet): http://git-scm.com/docs
 
