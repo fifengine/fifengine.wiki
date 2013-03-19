@@ -3,7 +3,7 @@ Welcome to the fifengine (fife for short) wiki!  Over the next few months we wil
 #### About fife
 * [Homepage](http://www.fifengine.net)
 * [[Features]]
-* [[Games|Games using fife]]
+* [[Games using fife|Games]]
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
 * [[FAQ]]
 
