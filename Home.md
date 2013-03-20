@@ -10,8 +10,8 @@ Welcome to the fifengine (fife for short) wiki!  Over the next few months we wil
 #### Guides and information for developers
 * [[Working with git|git]]
 * [[Compiling fife|Compiling-fife]]
-* [[Engine Documentation|Engine-Documentation]]
-* [[Developer Guidelines|Developer-Guidelines]]
+* [[Engine documentation|Engine-documentation]]
+* [[Developer guidelines|Developer-guidelines]]
 
 #### Contributing (we need more contributors!)
 
