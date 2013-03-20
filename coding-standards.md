@@ -53,7 +53,7 @@ class IResourceManager;
 
 #### Attribute/Member names
 
-  * Start with a 'm_'
+  * Start with a `m_`
   * Should not contain any more underscores
   * First word is lower case, the rest start with an upper case letter
 
