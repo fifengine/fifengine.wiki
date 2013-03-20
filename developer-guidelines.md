@@ -17,7 +17,7 @@ documents:
   * [[C++ Coding Standards|Coding-standards]]
   * [[Python Coding Standards|Python-coding-standards]]
 
-## Git commit guidelines
+## Git guidelines
 
 See our [[working with git|git]] page. 
 
@@ -26,11 +26,11 @@ See our [[working with git|git]] page.
   * Apart from the previous points, commit often.
   * The commit log message should contain a summarization of your commited changes along with the ticket number you are working on.
 
-## Input File Formats
+## Input file formats
 
 fife's accepted input file format is XML. The XML format should be used when describing data (metadata). Any new or existing functionality (like font file definitions) should also use the XML format.
 
-## Exceptions and Return Codes
+## Exceptions and return codes
 
 Exceptions should only be thrown for exceptional situations. Examples of when to throw an exception are if the engine failed to create the OpenGL device context or if SDL failed to initialize. These are errors that '''cannot be recovered from''' and an exception should be thrown. In '''all other cases''' you should somehow recover from the situation. For example, if a function returns a list of instances but couldn't find any, return an empty list.
 
