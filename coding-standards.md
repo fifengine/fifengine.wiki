@@ -4,8 +4,8 @@ This article depicts the common rules of [programming style](http://en.wikipedia
 
 ## Files
 
-  * Headers files end with .h
-  * Source files end with .cpp
+  * Headers files end with `.h`
+  * Source files end with `.cpp`
   * Only one class per h/cpp file. (With a exception for classes that are extremely simple and clearly belong together.)
   * The files should be named after the (main)class they implement, but all in lowercase.
 
@@ -41,8 +41,8 @@ class GuiChanManager;
 
   * First character in a name is upper case
   * Use upper case letters as word separators, lower case for the rest of a word
-  * No underscores ('_')
-  * Abstract classes should start with an 'I'
+  * No underscores: `_`
+  * Abstract classes should start with an `I`
 
 Also knows as "upper camel case". See the [Camel Case](http://en.wikipedia.org/wiki/CamelCase) article at wikipedia.
 
