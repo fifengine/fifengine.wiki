@@ -7,7 +7,7 @@ Updated at 20:00 UTC every day.
 * [Doxygen - Engine C++ Documentation](http://www.fifengine.net/doxygen)
 * [Epydoc - Python Module, Extension, and Pychan Code Documentation](http://www.fifengine.net/epydoc)
 
-=== Documentation Warnings ===
+### Documentation Warnings
 
 Here are the warnings/errors produced by the automated documentation processes.
 
