@@ -1,6 +1,10 @@
 Welcome to the fifengine (fife for short) wiki!  Over the next few months we will slowly be migrating our [current wiki](http://wiki.fifengine.net) to [Github](https://github.com/fifengine/fifengine/wiki).  This is where you will find all the info you need to work on and/or with fife!
 
 #### About fife
+fife is a cross platform <u>game creation framework</u>.  It provides you with the ability to create a game using C++ or Python interfaces.  This means you need to have little to no knowledge of C++ to make a game!
+
+We tried to make fife as flexible as possible so it is not tied to any genre in specific.  You can make just about any 2D game with fife but it is more geared toward a RTS or RPG in just about any view style (isometric or top-down).
+
 * [Homepage](http://www.fifengine.net)
 * [[Features]]
 * [[Games using fife|Games]]
