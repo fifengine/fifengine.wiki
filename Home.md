@@ -16,6 +16,8 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [[Compiling fife|Compiling-fife]]
 * [[Engine documentation|Engine-documentation]]
 * [[Developer guidelines|Developer-guidelines]]
+* [C++ tutorials](https://github.com/fifengine/cpp-tutorials)
+* [Python tutorials](https://github.com/fifengine/python-tutorials)
 
 #### Contributing (we need more contributors!)
 
