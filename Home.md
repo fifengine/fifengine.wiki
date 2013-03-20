@@ -1,6 +1,6 @@
 Welcome to the fifengine (fife for short) wiki!  Over the next few months we will slowly be migrating our [current wiki](http://wiki.fifengine.net) to [Github](https://github.com/fifengine/fifengine/wiki).  This is where you will find all the info you need to work on and/or with fife!
 
-#### About fife
+## About fife
 fife is a cross platform <u>game creation framework</u>.  It provides you with the ability to create a game using C++ or Python interfaces.  This means you need to have little to no knowledge of C++ to make a game!
 
 We tried to make fife as flexible as possible so it is not tied to any genre in specific.  You can make just about any 2D game with fife but it is more geared toward a RTS or RPG in just about any view style (isometric or top-down).
@@ -11,7 +11,7 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
 * [[FAQ]]
 
-#### Guides and information for developers
+## Guides and information for developers
 * [[Working with git|git]]
 * [[Compiling fife|Compiling-fife]]
 * [[Engine documentation|Engine-documentation]]
@@ -19,7 +19,7 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [C++ tutorials](https://github.com/fifengine/cpp-tutorials)
 * [Python tutorials](https://github.com/fifengine/python-tutorials)
 
-#### Contributing (we need more contributors!)
+## Contributing (we need more contributors!)
 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
 
@@ -31,7 +31,7 @@ We are especially looking for:
 
 Check out the [[Contributing]] article for more information!
 
-#### Communication
+## Communication
 
 So you would like to ask a question, chat or just yell at us for something?  We use several forms of communication for you to do just that:
 *  [IRC](http://irc.fifengine.net) - #fife on irc.freenode.net
