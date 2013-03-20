@@ -24,7 +24,7 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
 
 We are especially looking for:
-* [[Engine developers|Engine-developers]] - All skill levels in C++ and Python
+* [[Engine developers|Help-wanted]] - All skill levels in C++ and Python
 * [[Web designers|Web-designers]] - Our website needs an overhaul
 * [[Packagers]] - We need people to help package fife on all operating systems (automate?)
 * [[Artists]] - They are always welcome to contribute some art where it's needed
