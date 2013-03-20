@@ -1,11 +1,11 @@
 ## Introduction
 
-This article describes all the features the engine currently supports. Features are organized into categories for easy reference. As we continue to add features to FIFE we will update this article to keep it up to date. Note that because a feature is listed here does not mean that feature is 100% bug free. You may from time to time stumble upon a bug. Please file any bugs you find using the [fife issues](https://github.com/fifengine/fifengine/issues) page.
+This article describes all the features the engine currently supports in the [master](https://github.com/fifengine/fifengine) branch. Features are organized into categories for easy reference. As we continue to add features to FIFE we will update this article to keep it up to date. Note that because a feature is listed here does not mean that feature is 100% bug free. You may from time to time stumble upon a bug. Please file any bugs you find using the [fife issues](https://github.com/fifengine/fifengine/issues) page.
 
 ## Audio
 
   * Formats
-    * OggVorbis
+    * [OggVorbis](http://www.vorbis.com/)
   * Large file streaming
   * Looping
 
@@ -31,7 +31,7 @@ This article describes all the features the engine currently supports. Features 
     * Camera Editor plugin
   * Image atlas editor
     * Create/Edit image atlases
-    * Multi-platform (written in Qt)
+    * Multi-platform (written in [Qt](http://qt-project.org/))
 
 ## Event handling
 
@@ -46,15 +46,21 @@ Support for the following event types, can be bind to scripting functionality:
 
 Support for following font formats:
 
-  * True type (using SDL_ttf)
+  * True type (using [SDL_ttf](http://www.libsdl.org/projects/SDL_ttf/))
   * Bitmap fonts
 
 ## Graphical User Interface
 
   * Ingame console with support for executing Python code / scripts
-  * Fully customizable GUIs via our Python wrapper (Pychan) for the [fifechan](https://github.com/fifengine/fifechan) user interface library
-    * Layouts can be stored in XML files
-    * Skinable
+  * Fully customizable GUIs via
+    * [fifechan](https://github.com/fifengine/fifechan)
+      * Python wrapper via our pychan extension
+      * XML layouts
+      * Skinable
+    * [CEGUI](http://www.cegui.org.uk)
+      * Python wrapper (PyCEGUI)
+    * [librocket](http://librocket.com/)
+      * [Python wrapper](http://librocket.com/wiki/documentation/PythonManual)
 
 ## Graphics
 
@@ -72,8 +78,8 @@ Support for following font formats:
 
 ### Effects
 
-  * Lighting (OpenGL only)
-  * Fog of War (OpenGL only)
+  * Lighting (OpenGL renderer only)
+  * Fog of War (OpenGL renderer only)
 
 ## Maps
 
@@ -97,10 +103,9 @@ Support for following font formats:
 ## Renderer
 
   * Support for different renderers via render backend approach (currently SDL + OpenGL backend available)
-  * Free choice:
-    * Resolution
-    * Bit-depth (16, 24, 32bit)
-    * Window mode (fullscreen & windowed)
+  * Various resolutions
+  * Bit-depth (16, 24, 32bit)
+  * Window mode (fullscreen & windowed)
 
 ### SDL
 
@@ -111,6 +116,7 @@ Support for following font formats:
   * Transparency for tiles & objects
   * Colorkey for fast transparency effects
   * Lighting effects
+  * Fog of War
 
 ## View
 
