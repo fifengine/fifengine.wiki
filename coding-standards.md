@@ -457,7 +457,6 @@ For simple examples you can use **@code** and **@endcode**.
  * ac.doSomethingAwesome();
  * @endcode
  */
-``` 
 ```
 
 ## License
