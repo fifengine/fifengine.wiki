@@ -283,14 +283,12 @@ namespace FIFE {
 
 //Instead of including the boost unit test header <boost/test/unit_test.hpp> 
 //directly, use for tests that reside in tests/core_tests:
-
 #include "fife_unit_test.h"
 
 //Instead of including any OpenAL headers directly, use:
 #include "audio/fife_openal.h"
 
 //Instead of including the C99 stdint.h header directly, use:
-
 #include "util/base/fife_stdint.h"
 
 //Instead of including the cmath header directly, use:
@@ -460,7 +458,8 @@ For simple examples you can use **@code** and **@endcode**.
  * @endcode
  */
 ``` 
- 
+```
+
 ## License
 
   * If you directly copy and paste code from another project the original copyright header needs to stay in place! Don't add a FIFE header to the file in this case.
