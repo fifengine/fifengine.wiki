@@ -8,7 +8,7 @@ when you are working on fife. Any fife developer should be VERY familiar with
 them before implementing any new features. If you notice any part of fife that
 does NOT comply to these philosophies please create an [issue](https://github.com/fifengine/fifengine/issues).
 
-## Coding Standards
+## Coding standards
 
 We have a good set of coding standards that have been followed for some time.
 They are quite detailed and have been described in detail in the following
@@ -17,11 +17,11 @@ documents:
   * [[C++ Coding Standards|Coding-standards]]
   * [[Python Coding Standards|Python-coding-standards]]
 
-## Git Commit Guidelines
+## Git commit guidelines
 
-First, see our [[working with git|git]] page. 
+See our [[working with git|git]] page. 
 
-  * Code should compile without warnings on a recent gcc(4.x) and at least the -Wall flag before you consider commiting it. It's ok to commit something with some warnings if you are still working on it and it's not finished yet.
+  * Code should compile without warnings on a recent gcc(4.x) and at least the -Wall flag.
   * If you do something that breaks lots of stuff and will take some time, create your own branch.
   * Apart from the previous points, commit often.
   * The commit log message should contain a summarization of your commited changes along with the ticket number you are working on.
