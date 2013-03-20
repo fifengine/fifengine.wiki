@@ -1,5 +1,5 @@
 ## Introduction
-We use a slightly modified version of the official [http://www.python.org/dev/peps/pep-0008/ Style Guide for Python code] as a basis for our coding standards. This article describes our modifications and additions and also contains a summary of the coding standards. Reading the official style guide is highly recommended before moving on, as this article merely complements it.
+We use a slightly modified version of the official [Style Guide for Python code](http://www.python.org/dev/peps/pep-0008/) as a basis for our coding standards. This article describes our modifications and additions and also contains a summary of the coding standards. Reading the official style guide is highly recommended before moving on, as this article merely complements it.
 
 ## Files
 * Python files end with .py
@@ -7,9 +7,7 @@ We use a slightly modified version of the official [http://www.python.org/dev/pe
 * The files should be named after the (main)class they implement, but all in lowercase.
 
 ## Executable python files
-Python files which are meant to be executed directly, should have a shebang on the very first line. They should also have the subversion property svn:executable. 
-
-If your python file is not made for direct execution, it should not have neither a shebang nor the svn property.
+Python files which are meant to be executed directly, should have a shebang on the very first line.  If your python file is not made for direct execution, it should not have neither a shebang.
 
 The shebang we use is: `#!/usr/bin/env python`
 
@@ -18,40 +16,40 @@ The shebang we use is: `#!/usr/bin/env python`
 ### General
 
 * Internal or non-public variables, functions or classes are prefixed with an underscore
-* If you ''really'' do not want subclasses or other parts of python to use a member or method, prefix it with two underscores to invoke python's name mangling
+* If you **really** do not want subclasses or other parts of python to use a member or method, prefix it with two underscores to invoke python's name mangling
 
 ### Package and module names
 * Module names are named after the class it contains, but all lowercase
-* Package names are also lowercase. Do not use underscores (_)
+* Package names are also lowercase. Do not use underscores: `_`
 
 ### Class names
-* Class names use CamelCase. Example: TestFactory, not test_factory, testFactory, Test_Factory, etc.
+* Class names use CamelCase. Example: `TestFactory`, **not** `test_factory`, `testFactory`, `Test_Factory`, etc.
 
 ### Function and method names
-''This differ from python style guide''
-* Function names start with a small letter. (Example: def getRoofVisible())
+**This differ from python style guide**
+* Function names start with a small letter. (Example: `def getRoofVisible()`)
 
 ### Function and method arguments
-* Always use 'self' for the first argument to instance methods. (Example: def setVisible(self, visible): )
-* Always use 'cls' for the first argument to [http://docs.python.org/library/functions.html#classmethod class methods]. '''TODO: Write an example'''
+* Always use `self` for the first argument to instance methods. (Example: `def setVisible(self, visible):`)
+* Always use `cls` for the first argument to [class methods](http://docs.python.org/library/functions.html#classmethod). **TODO: Write an example**
 
 ### Variables and constants
-* Class members start with a prefix _ and are all lowercase (Example: _roofshift_x )
-* Parameter variables have no prefix and are also all lowercase. (Example: myparamvar)
-* Local variables have no prefix and are all lowercase. (Example: mylocalvar)
+* Class members start with a prefix _ and are all lowercase (Example: `_roofshift_x` )
+* Parameter variables have no prefix and are also all lowercase. (Example: `myparamvar`)
+* Local variables have no prefix and are all lowercase. (Example: `mylocalvar`)
 
-* Constants are all uppercase with underscore separating the words. Example: MAX_LINES
+* Constants are all uppercase with underscore separating the words. Example: `MAX_LINES`
 
 ## Coding Style
 
 ### Indentation & Whitespace
-* Indentation is done by a real tab. ''This differ from python style guide''
-* ''Never mix tabs and spaces!''
+* Indentation is done by a real tab. **This differs from python style guide!**
+* **Never mix tabs and spaces!**
 * Don't leave whitespace at the end of lines.
 * Emacs people: Emacs may use a mixture of spaces and tabs to indent. Make sure this feature is disabled.
 
 ### Blank lines
-* Separate top-level functions and class definitions with two blank lines
+* Separate top-level functions and class definitions with two blank lines.
 * Method definitions inside a class are separated by a single blank line.
 * Extra blank lines may be used (sparingly) to separate groups of related functions.
 * Use blank lines in functions, sparingly, to indicate logical sections.
@@ -93,27 +91,12 @@ Avoid using boolean parameters and if you need them, supply as keywords argument
 
 ### Multiple Inheritance
 
-* In case you feel tempted to use multiple inheritance, read this first: [http://www.parashift.com/c++-faq-lite/multiple-inheritance.html#faq-25.4] (even the whole article is a good read).
-* In most of the cases, you can avoid multiple inheritance altogether with proper design. If you still feel urge to use it, try to use pure interfaces (no method implementations in addition to empty destructor). Prefix these classes with 'I'-letter (e.g. ITriggerController)
+* In case you feel tempted to use multiple inheritance, read this first: http://www.parashift.com/c++-faq-lite/multiple-inheritance.html#faq-25.4 (even the whole article is a good read).
+* In most of the cases, you can avoid multiple inheritance altogether with proper design. If you still feel urge to use it, try to use pure interfaces (no method implementations in addition to empty destructor). Prefix these classes with `I`-letter (e.g. `ITriggerController`)
 * If you still feel that implementation multi-inheritance is the way to go, discuss this first with other developers.
 
-### Sample Source Files
-Template source files can be found from svn:
-'''TODO: Write a sample file and commit it to svn'''
-
-## Complexity Management
-* FIFE is organized into distinct, layered modules. Understand the intended structure, read [[Architecture Documentation]].
-* In general, avoid introducing cyclic dependencies between modules (and even classes and source files). Uni-directional dependencies increase modularity.
-* Having modular system has the following benefits
-  * Loosely coupled system is easier to maintain
-  * Having defined interfaces between modules, you know which parts of the system your changes are possibly going to affect (thus work division gets easier)
-  * System is easier to understand
-  * Further reading:
-    * http://en.wikipedia.org/wiki/Coupling_%28computer_science%29
-* High level structure is enforced with source analyzers, which are run along other tests. Run tests always before making a commit
-
 ## Commenting / Documentation
-'''TODO: Add class documentation documentation.'''<br/>
+**TODO: Add class documentation documentation.**
 
 The level of commenting outlined here may seem excessive, but it will make the code much easier to understand when a new coder has to work with the system, something that will inevitably be happening in an Open Source project like FIFE. So please, don't become lax with the commenting.
 
@@ -128,12 +111,7 @@ Write the public documentation and comments from the point of a user.
 
 ### Commenting Files
 
-All files should have a documentation string.
-That is '''the''' place to document the interaction and purpose
-of the module. You should link to most relevant classes
-and functions for the module. Try to explicitly state
-bugs, shortcomings and the dark and fuzzy areas of the code
-which need improvement.
+All files should have a documentation string. That is **the** place to document the interaction and purpose of the module. You should link to most relevant classes and functions for the module. Try to explicitly state bugs, shortcomings and the dark and fuzzy areas of the code which need improvement.
 
 ```
   """
@@ -164,10 +142,7 @@ which need improvement.
 
 ### Commenting Methods
 
-All methods should be documented, no matter how trivial.
-Here's an example of how to document using epydoc style. If possible
-link to other relevant functions, provide a use case and give
-information on the expected results of the function.
+All methods should be documented, no matter how trivial. Here's an example of how to document using epydoc style. If possible link to other relevant functions, provide a use case and give information on the expected results of the function.
 
 ```
  def findSomething(self, param):
@@ -198,7 +173,7 @@ Comments inside the body of a method should be kept to a minimum in simple funct
 
 Member variables should all be commented. Either individual variables, or blocks of variables with a similar function, as long as all member variables are in some way described. This is not a substitute for good variable names, but rather a way to make clear the use of each member variable.
 
-The documentation should be in the '''__init__''' function.
+The documentation should be in the `__init__` function.
 
 ```
  def __init__(self):
@@ -219,9 +194,9 @@ Descriptions of local variables shouldn't be necessary as long as descriptive na
 Along with other comments, use gotcha keywords to mark unfinished tasks in the code. Consider a robot will parse your comments looking for keywords, stripping them out, and making a report so people can make a special effort where needed.
 
 * Gotcha Keywords
-  * '''TODO: topic'''
+  * **TODO: topic**
     * Means there's more to do here, don't forget.
-  * '''FIXME: topic'''
+  * **FIXME: topic**
     * Means there's a known bug here, explain it and optionally give a trac id
 
 ## License
@@ -267,4 +242,4 @@ Along with other comments, use gotcha keywords to mark unfinished tasks in the c
 ```
 
 ## References
-* http://www.python.org/dev/peps/pep-0008/ Style Guide for Python code
+* [Style Guide for Python code](http://www.python.org/dev/peps/pep-0008/)
