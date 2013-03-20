@@ -3,7 +3,7 @@ Contribute
 
 So you've got an awesome idea to throw into FIFE or you want to contribute by fixing an [issue](https://github.com/fifengine/fifengine/issues):
 
-* Please follow the [C++ Coding Standards](http://wiki.fifengine.net/Coding_standards) or [Python Coding Standards](http://wiki.fifengine.net/Python_coding_standards) when modifying code.
+* Please follow the [[C++ Coding Standards|coding-standards]] or [[Python Coding Standards|Python-coding-standards]] when modifying code.
 
 
 Workflow
