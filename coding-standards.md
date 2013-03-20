@@ -126,7 +126,7 @@ DWORD       someVar2;
 std::string idSting;
 ```
 
-  * **Always initialize variables***, and when initializing groups of variables align the code as shown. 
+  * **Always initialize variables**, and when initializing groups of variables align the code as shown. 
 
 ```
 someVar1 = 0; 
