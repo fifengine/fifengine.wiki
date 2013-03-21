@@ -23,5 +23,5 @@ If you want to help out with some source code please read the [[Contributing]] w
 
 If you are interested in any other field please post your interest on the [fife forums](http://forums.fifengine.net/index.php?board=8.0) or come talk to us on [IRC](http://irc.fifengine.net) in the #fife channel on irc.freenode.net.
 
-The best part about contributing in an open source project is you get the satisfaction of improving a project, as well as full recognition for your work!  It might help out on that next job application!
+The best part about contributing to an open source project is you get the satisfaction of improving a project, not to mention full recognition for your work!  It might help out on that next job application!
 
