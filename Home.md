@@ -19,6 +19,9 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [C++ tutorials](https://github.com/fifengine/cpp-tutorials)
 * [Python tutorials](https://github.com/fifengine/python-tutorials)
 
+### Archived readonly SVN repo
+To browse our **OLD** SVN repo goto our [websvn](http://fifengine.net/websvn) repo browser.  You can also checkout the old repo by typing `svn co http://fifengine.net/fifesvnrepo/trunk` if you so desire.
+
 ## Contributing (we need more contributors!)
 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
