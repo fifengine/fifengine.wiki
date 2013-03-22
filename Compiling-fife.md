@@ -1,4 +1,3 @@
-This page is **under construction** but you can still find this information on our old wiki here: http://wiki.fifengine.net/Guides_%26_tutorials
 
 ## Supported tools
 
