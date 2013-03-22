@@ -21,4 +21,8 @@ fife depends on a multitude of external libraries.  Check out the [[dependencies
 
 To build fife on all platforms you need to use scons.  See the [[scons]] wiki page for a complete listing of scons options and their descriptions.
 
+## Building fife from source
 
+* [[Windows|building on windows]]
+* [[Linux|building on linux]]
+* [[OS X|building on osx]]
