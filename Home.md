@@ -13,6 +13,13 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
 * [[FAQ]]
 
+## Making a game with fife
+
+* fife manual - This project has not been kicked off yet
+* [Python Tutorials](https://github.com/fifengine/python-tutorials)
+* [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
+* [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
+
 ## Guides and information for developers
 * [[Working with git|git]]
 * [[Compiling fife|Compiling-fife]]
@@ -23,13 +30,6 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 
 ### Archived readonly SVN repo
 To browse our **OLD** SVN repo goto our [websvn](http://fifengine.net/websvn) repo browser.  You can also checkout the old repo by typing `svn co http://fifengine.net/fifesvnrepo/trunk` if you so desire.
-
-## Making a game with fife
-
-* fife manual - This project has not been kicked off yet
-* [Python Tutorials](https://github.com/fifengine/python-tutorials)
-* [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
-* [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
 
 ## Contributing (we need more contributors!)
 
