@@ -53,7 +53,6 @@ These are all the dependencies that need to be installed to build FIFE from sour
 * **fife-swig** - Generates the swig wrappers
 * **fife** - This is an alias that build fife-shared, fife-static, fife-python and fife-swig
 * **projects** - Creates all the project files (code-blocks windows, code-blocks linux, msvc, msvc9)
-* **ext** - **(LINUX ONLY)** Builds guichan in the `<FIFE>/ext` directory.
 * **docs** - Builds the doxygen documents (requires doxygen to be installed)
 
 ### Install Targets
