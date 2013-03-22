@@ -8,6 +8,7 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [Homepage](http://www.fifengine.net)
 * [[Features]]
 * [[Media]]
+* [[Get fife|Downloads]]
 * [[Games using fife|Games]]
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
 * [[FAQ]]
