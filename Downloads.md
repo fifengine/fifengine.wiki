@@ -10,7 +10,7 @@ The below files include only the FIFE source code and Tools.  It does NOT includ
 * [FIFE_0.3.4 Source Code (tar.gz)](http://sourceforge.net/projects/fife/files/active/src/fife_0.3.4.tar.gz/download)
 * [ FIFE_0.3.4 Source Code (zip)](http://sourceforge.net/projects/fife/files/active/src/fife_0.3.4.zip/download)
 
-==== Other ====
+#### Other
 If you have FIFE installed you can extract these files anywhere and you will be able to run them.
 * **Demos** (rio_de_hola, pychan_demo and shooter demos)
   * [FIFE_0.3.4 Demos (tar.gz)](http://sourceforge.net/projects/fife/files/active/demos/fife_0.3.4_demos.tar.gz/download FIFE_0.3.4 Demos (tar.gz))
