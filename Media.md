@@ -1,1 +1,1 @@
-This is where you will find various media including screenshots and videos.  Currently this page is **under construction**.  Don't worry though because we do have screenshots on our old wiki here: http://wiki.fifengine.net/Screenshots
+This is where you will find various media including screenshots and videos.  Currently this page is **under construction**.  Don't worry though because we do have screenshots on our old wiki here: http://archivewiki.fifengine.net/Screenshots
