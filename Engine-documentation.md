@@ -13,3 +13,6 @@ Here are the warnings/errors produced by the automated documentation processes.
 
 * [Doxygen warning messages](http://www.fifengine.net/doxygen/doxygen-log.txt) 
 * [Epydoc log](http://www.fifengine.net/epydoc/epydoc-log.html)
+
+## Additional docs
+* [[Engine settings]]
