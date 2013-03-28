@@ -44,7 +44,7 @@ We are especially looking for:
 
 Check out the [[Contributing]] article for more information!
 
-## Communication
+## Community
 
 So you would like to ask a question, chat or just yell at us for something?  We use several forms of communication for you to do just that:
 *  [IRC](http://irc.fifengine.net) - #fife on irc.freenode.net
