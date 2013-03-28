@@ -34,7 +34,7 @@ Our old wiki is still available [here](http://archivewiki.fifengine.net) if you 
 
 ## Contributing (we _need_ your help!)
 
-Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
+Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [open issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
 
 We are especially looking for:
 * [[Engine developers|Help-wanted#engine-developers]] - All skill levels in C++ and Python
