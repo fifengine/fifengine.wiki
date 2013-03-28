@@ -14,7 +14,9 @@ Here are the warnings/errors produced by the automated documentation processes.
 * [Doxygen warning messages](http://www.fifengine.net/doxygen/doxygen-log.txt) 
 * [Epydoc log](http://www.fifengine.net/epydoc/epydoc-log.html)
 
-## Engine settings file (Python specific)
+## Engine settings
+
+**NOTE: This information is Python specific**
 
 When a Python program wants to use FIFE engine, it has to provide some basic engine settings to FIFE. This is done by writing the settings to a xml file and let FIFE know the file name. FIFE loads the settings from that file. If no file is given, FIFE searches for the "settings.xml" file in the current directory. This section describes the different settings that can be set in settings.xml file.
 
