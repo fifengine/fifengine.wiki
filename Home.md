@@ -10,7 +10,7 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [[Media]]
 * [[Download fife|Downloads]]
 * [[Games using fife|Games]]
-* [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
+* [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md) - See [GNU Lesser General Public License v2.1 (LGPL-2.1) Explained](http://www.tldrlegal.com/l/LGPL2) for more info
 * [[FAQ]]
 
 ## Making a game with fife
