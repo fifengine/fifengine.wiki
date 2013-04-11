@@ -43,3 +43,5 @@
 ### opengle
 ### sdl
 ## view
+### camera
+**helios** - you can produce a nice bug with camera, get the location ref and change the coordinates, the camera will be on the old position until some other updates came up (or you have an attached instance or so)
