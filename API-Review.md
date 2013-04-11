@@ -1,7 +1,7 @@
 # Modules
 ## audio
 ### FIFE::SoundManager
-**prock - April 11th, 2013** - `SoundManager` isn't very robust.  Requires some additional features like:
+**prock - April 11th, 2013** - `SoundManager` isn't very robust.  Requires some work like:
 * sound groups - emitters can be added to groups to allow for modifying a group of sounds at once.  Example of some logical groups are: Background sound effects, foreground effects, music.  Groups could potentially be used for modifying the position of multiple emitters at once.
 * emitters should be added to the map so positional sounds can be tracked and updated automatically as opposed to clients needed to track all that information.  Attached to an instance perhaps?
 * `SoundClipManager` reuses a lot of code from `ImageManager` for managing shared pointers.  This code should be stripped and made into a template.
@@ -11,6 +11,8 @@
 * Better management of clips when playing the same clip multiple times at the same time OR when the maximum number of clips are playing at once.  OpenAL has some limits here so the manager should determine which sounds it needs to cut short in order to play the requested clip.
 * OpenAL errors needs to be handled more gracefully.  Exceptions could be avoided in most cases I would imagine.
 * Fade in/out effects could easily be added.  Other effects need to be well thought out.
+
+**prock - April 11th, 2013** - In general the FIFE coding standard is followed there are a few variable alignment issues and maybe some member variable comment issues.
 
 ## controller
 ## eventchannel
