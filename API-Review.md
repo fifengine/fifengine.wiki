@@ -45,6 +45,7 @@
 ### resource
 ### structures
 ### time
+**prock - April 11th, 2013** - `Timer` uses the callback pattern.  Could probably change this to the Observer pattern quite easily.  I don't see a real good reason not to use the observer pattern here.
 ### utf8
 ## vfs
 ### dat
