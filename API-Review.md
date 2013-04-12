@@ -12,7 +12,7 @@
 * OpenAL errors needs to be handled more gracefully.  Exceptions could be avoided in most cases I would imagine.
 * Fade in/out effects could easily be added.  Other effects need to be well thought out.
 
-**prock - April 11th, 2013** - In general the FIFE coding standard is followed there are a few variable alignment issues and maybe some member variable comment issues.
+**prock - April 11th, 2013** - In general the FIFE coding standard is followed there are a few variable alignment issues and maybe some member variable comment issues.  Also some naming conventions issues.
 
 ## controller
 **prock - April 12th, 2013** - The `Engine` does not create the gui manager.  It is left up to the client, this however creates some memory boundry issues as the engine assumes ownership of the manager.  I'm thinking instead of the hybrid gui manager we could add a mechanism that the client could add multiple gui managers here.  As a suggestion the API could potentially be: `guimanager = engine.addGuiManager("CEGUI")` or `guimanager = engine.addGuiManager("fifechan")`, etc etc.  Much like we do for the render backend.  This however introduces an inflexibility as clients would be unable to define their own GUI manager (unless there is some C++ fu that can be done here).
@@ -48,12 +48,39 @@
 
 ## loaders
 ### audio
+**prock - April 12th, 2013**
+* Filenames should not have underscores
+* Member variables need to be aligned
+* Use of boost::scoped_ptr<> in `SoundDecoderOgg` should be reviewed
+
 ### map
 ### video
 
 ## model
+**prock - April 12th, 2013**
+* Why does `Model` inherit `FifeClass`?
+* member variable naming convention issues
+* Created and adopted grids???   perhaps there is a better way?
+
 ### metamodel
+**prock - April 12th, 2013**
+* more `getId()` issues here
+* In `FIFE::Object`, `setFilename()` could perhaps be renamed as this is really just a means to store what file the object was loaded from.  Could potentially extend it and add some meta data instead?  like: `setMetaData("key", "value");`.  Would be a quick and dirty way to add details about the object when needed.
+* In `TimeProvider::setMultiplier()` we should not throw an exception as we can clamp it at 0.  Warning in the log would suffice.
+* `TimeProvider` - member variable name convention issues.
+* `CellGrid::getName()` - there is a comment here asking if it's deprecated
+* `CellGrid` should really be named `ICellGrid`.
+
 ### structures
+**prock - April 12th, 2013**
+* `Instance` is very bloated.  Not sure we'll be able to change this for FIFE 1.0 but we should try and think of ways to split this class up a bit.
+* `InstanceActionListener` doesn't not conform to our naming conventions.  It should be `IInstanceActionListener`.  Same goes for `InstanceChangeListener`, and `InstanceDeleteListener`.
+* `Instance::getId()` - string? integer? FifeId?  this is confusing and not standard.  We need to settle on seomthing here.
+* `Instance::getLocation()` returns a copy of the location.  Interesting note in the code comments: @note does not return const Location&, since swig wont be const correct
+* Some names of functions could be reviewed here (not that they are bad).  `callOnActionFrame()`,`refresh()`, etc.
+* `Instance` should be re-organized.  Variables and methods are kindof all over the place.
+* `CellChangeListener` should be renamed to `ICellChangeListener`, same with `CellDeleteListener`, `LayerChangeListener`, `MapChangeListener`, etc etc
+* `FIFE::Map` adopts camera...   could change this to a factory?
 
 ## pathfinder
 
