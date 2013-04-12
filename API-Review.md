@@ -15,6 +15,10 @@
 **prock - April 11th, 2013** - In general the FIFE coding standard is followed there are a few variable alignment issues and maybe some member variable comment issues.
 
 ## controller
+**prock - April 12th, 2013** - The `Engine` does not create the gui manager.  It is left up to the client, this however creates some memory boundry issues as the engine assumes ownership of the manager.  I'm thinking instead of the hybrid gui manager we could add a mechanism that the client could add multiple gui managers here.  As a suggestion the API could potentially be: `guimanager = engine.addGuiManager("CEGUI")` or `guimanager = engine.addGuiManager("fifechan")`, etc etc.  Much like we do for the render backend.  This however introduces an inflexibility as clients would be unable to define their own GUI manager (unless there is some C++ fu that can be done here).
+
+**prock - April 12th, 2013** - In `EngineSettings` there are a lot of cases where we use function names like `setSDLRemoveFakeAlpha()` or `setGLUseFramebuffer()`.  These should actually be something like `setSdlRemoveFakeAlpha()` and `setGlUseFrameBuffer()` (I'm assuming here that framebuffer is actually 2 words?).
+
 ## eventchannel
 ### base
 ### command
