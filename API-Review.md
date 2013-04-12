@@ -20,28 +20,46 @@
 **prock - April 12th, 2013** - In `EngineSettings` there are a lot of cases where we use function names like `setSDLRemoveFakeAlpha()` or `setGLUseFramebuffer()`.  These should actually be something like `setSdlRemoveFakeAlpha()` and `setGlUseFrameBuffer()` (I'm assuming here that framebuffer is actually 2 words?).
 
 ## eventchannel
+
+**prock - April 12th, 2013** - As a general statement filenames are wrong.  `ec_` should be stripped.  Also there are a lot of non standard member variable names.  Variable alignments when defining should also be reviewed for pretty much every file in eventchannel.  Member variables need to be documented properly.
+
+**prock - April 12th, 2013** - In `EventManager` we do some odd things with keyboard input.  Take a look at `processKeyEvent()` and you'll see why.  We had an issue with this come up recently.  This is also why `KeyFilter` exists it seems. 
+
 ### base
+**prock - April 12th, 2013** - Odd but `Event` seems to be using SDL directly to get a timestamp.  Should it not be using the FIFE time manager?
+
 ### command
 ### key
 ### mouse
 ### sdl
 ### source
+**prock - April 12th, 2013** - `EventSourceType` is out of date as it has a reference to GUICHAN.  I don't recall anyone ever using this but it should be fixed (as well as adding the other possible GUI engines.
 ## ext
+
 ## gui
+**prock - April 12th, 2013** - Any particular reason we pass the SDL event to the GUI managers?  Couldn't we just pass the proper event type?  This would reduce the coupling of SDL with the GUI managers.  **note** see my comment on `EventManager` above regarding key events.
+
 ### cegui
 ### fifechan
 ### hybrid
+**prock - April 12th, 2013** - Made a note about this in the Controller section.  Could we get rid of this and allow clients to add multiple GUI managers to the engine itself?
+
 ### librocket
+
 ## loaders
 ### audio
 ### map
 ### video
+
 ## model
 ### metamodel
 ### structures
+
 ## pathfinder
+
 ## savers
 ### map
+
 ## util
 ### base
 ### log
@@ -51,15 +69,18 @@
 ### time
 **prock - April 11th, 2013** - `Timer` uses the callback pattern.  Could probably change this to the Observer pattern quite easily.  I don't see a real good reason not to use the observer pattern here.
 ### utf8
+
 ## vfs
 ### dat
 ### raw
 ### zip
+
 ## video
 ### fonts
 ### opengl
 ### opengle
 ### sdl
+
 ## view
 ### camera
 **helios** - you can produce a nice bug with camera, get the location ref and change the coordinates, the camera will be on the old position until some other updates came up (or you have an attached instance or so)
