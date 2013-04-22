@@ -57,7 +57,7 @@ The shebang we use is: `#!/usr/bin/env python`
 ### Imports
 * Only one import per line
 
-```
+```py
 # Yes:
   import os
   import sys
@@ -81,7 +81,7 @@ The shebang we use is: `#!/usr/bin/env python`
 
 Avoid using boolean parameters and if you need them, supply as keywords arguments. If you use them and you can supply the as positional arguments - don't. The rationale here is that the meaning of boolean arguments is very difficult to see for the reader otherwise:
 
-```
+```py
   # Bad - What does the arg mean? Don't layout?
   self.adaptLayout(False)
   
@@ -113,7 +113,7 @@ Write the public documentation and comments from the point of a user.
 
 All files should have a documentation string. That is **the** place to document the interaction and purpose of the module. You should link to most relevant classes and functions for the module. Try to explicitly state bugs, shortcomings and the dark and fuzzy areas of the code which need improvement.
 
-```
+```py
   """
   Foo Module
   ==========
@@ -144,7 +144,7 @@ All files should have a documentation string. That is **the** place to document 
 
 All methods should be documented, no matter how trivial. Here's an example of how to document using epydoc style. If possible link to other relevant functions, provide a use case and give information on the expected results of the function.
 
-```
+```py
  def findSomething(self, param):
     """ Find all instances of foo, which match param
     
@@ -160,7 +160,7 @@ All methods should be documented, no matter how trivial. Here's an example of ho
 
 Comments inside the body of a method should be kept to a minimum in simple functions again. But in large functions, especially those that encapsulate key algorithms, relatively detailed descriptions of how the code is operating will make it much more maintainable.
 
-```
+```py
  # converts from screen space to world space
  x += xoffset
  y += yoffset
@@ -175,7 +175,7 @@ Member variables should all be commented. Either individual variables, or blocks
 
 The documentation should be in the `__init__` function.
 
-```
+```py
  def __init__(self):
     # Initialise the window size with sane defaults.
     self.window_width = self.DEFAULT_SIZE[0]
@@ -203,7 +203,7 @@ Along with other comments, use gotcha keywords to mark unfinished tasks in the c
 
 ### FIFE Python header
 
-```
+```py
 # -*- coding: utf-8 -*-
 
 # ####################################################################
