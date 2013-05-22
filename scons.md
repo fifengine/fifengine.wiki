@@ -27,15 +27,21 @@ NOTE: None of these targets install the demos or tools!
 ### Other Options
 
 * **--enable-debug** - Builds the debug version of the binaries
+* **--with-librocket** - Build with support for the librocket GUI library
+* **--with-cegui** - Build with support for the CEGUI GUI library
+* **--without-fifechan** - Build without support for the fifechan GUI library
 * **--disable-opengl** - Disable OpenGL support
 * **--disable-zip** - Disable ZIP archive support
 * **--disable-log** - Disable engine logging support
 * **--enable-rend-camzone** - Enables camera zone renderer
 * **--enable-rend-grid** - Enables camera grid renderer
 * **--enable-profile** - Build with profiling information
+* **--enable-release-assert**
 * **--prefix=DIR** - installation prefix
 * **--python-prefix=DIR** - Python module installation prefix
 * **--lib-dir=DIR** - Specifies where to install the static and shared fife lib, this is appended to prefix
+* **--local-tinyxml** - Use local tinyxml library instead of shipped one
+* **----without-githash**
 * **DESTDIR=DIR** - This is prepended to prefix and python-prefix
 * **CXXFLAGS=FLAGS** - If this is set it will override the default CXXFLAGS specified in SConstruct.
 
