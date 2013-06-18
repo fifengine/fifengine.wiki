@@ -4,9 +4,8 @@ This guide will help you build fife on various flavors of linux.
 
 You will need:
 * [XCode](http://developer.apple.com/tools/xcode/)
-* [MacPorts](http://www.macports.org/) - For installing dependencies
 
-Also ensure that all [[dependencies]] are installed properly by either installing them manually or using MacPorts.  Also be sure to grab the [[fife source code|Downloads#source]] package or download the latest source from [[git]].
+Also ensure that all [[dependencies]] are installed properly by compiling+installing them manually.  Also be sure to grab the [[fife source code|Downloads#source]] package or download the latest source from [[git]].
 
 ## Building fife
 
