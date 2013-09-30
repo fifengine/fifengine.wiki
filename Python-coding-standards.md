@@ -44,6 +44,7 @@ The shebang we use is: `#!/usr/bin/env python`
 
 ### Indentation & Whitespace
 * Indentation is done by a real tab. **This differs from python style guide!**
+* Use 4 spaces per indentation level.
 * **Never mix tabs and spaces!**
 * Don't leave whitespace at the end of lines.
 * Emacs people: Emacs may use a mixture of spaces and tabs to indent. Make sure this feature is disabled.
