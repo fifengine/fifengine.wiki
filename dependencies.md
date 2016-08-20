@@ -1,7 +1,7 @@
 These are all the dependencies that need to be installed to build FIFE from source.
 
 ### Frameworks
-* [SDL](http://www.libsdl.org/download-1.2.php) >= 1.2.8
+* [SDL](https://www.libsdl.org/download-2.0.php) >= 2.x
 * [SDL_ttf](http://www.libsdl.org/projects/SDL_ttf/) >= 2.0
 * [SDL_image](http://www.libsdl.org/projects/SDL_image/)  - **NOTE** there have been issues using SDL_image version 1.2.9.  Please use latest version!  See issue [#410](https://github.com/fifengine/fifengine/issues/410)
 * [boost](http://www.boost.org) >= 1.33.1
