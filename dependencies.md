@@ -16,6 +16,7 @@ These are all the dependencies that need to be installed to build FIFE from sour
 * [fifechan](http://fifengine.github.com/fifechan/) >= 0.1.0 
 * [opengl](http://www.opengl.org/) >= 1.3 **_optional_** for OpenGL support
 * [Qt4](http://qt-project.org/) **_optional_** for building Atlas Creator tool
+* libpng
 
 ### Scripting-related libraries
 * [swig](http://www.swig.org/) >= 1.3.40
@@ -23,6 +24,10 @@ These are all the dependencies that need to be installed to build FIFE from sour
 
 ### Compression libraries
 * [zlib](http://www.zlib.net/) >= 1.2
+
+### XML libraries
+
+* [TinyXML v1](https://sourceforge.net/projects/tinyxml/files/tinyxml/2.6.2/)
 
 ### Linux specific
 * Xcursor
