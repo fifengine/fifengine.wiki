@@ -58,7 +58,7 @@ Support for following font formats:
       * XML layouts
       * Skinable
     * [CEGUI](http://www.cegui.org.uk)
-      * Python wrapper (PyCEGUI)
+      * Python wrapper ([PyCEGUI](http://cegui.org.uk/wiki/PyCEGUI))
     * [librocket](http://librocket.com/)
       * [Python wrapper](http://librocket.com/wiki/documentation/PythonManual)
 
