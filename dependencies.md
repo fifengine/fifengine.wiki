@@ -17,7 +17,7 @@ These are all the dependencies that need to be installed to build FIFE from sour
 * [opengl](http://www.opengl.org/) >= 1.3 **_optional_** for OpenGL support
 * [Qt4](http://qt-project.org/) **_optional_** for building Atlas Creator tool
 * libpng
-* GLee (GL Easy Extension library) (is shipped with the source)
+* Glee v5.5 (GL Easy Extension library) (is shipped with the source)
 
 ### Scripting-related libraries
 * [swig](http://www.swig.org/) >= 1.3.40
