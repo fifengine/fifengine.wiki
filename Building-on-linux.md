@@ -33,8 +33,6 @@ libasound2-dev
 
 ## Building fife
 
-mkdir _build; cd _build; cmake ..
-
 Once all of the [[dependencies]] have been installed properly change directory to `<fife>` and type "mkdir _build; cd _build; cmake ..".
 
 ## Running the demos
