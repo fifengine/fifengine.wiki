@@ -1,6 +1,8 @@
-fife is a cross platform <u>game creation framework</u>.  It provides you with the ability to create a game using C++ or Python interfaces.  This means you need to have little to no knowledge of C++ to make a game!
+fife is a cross-platform 2D <u>game creation framework</u>.
 
-We tried to make fife as flexible as possible so it is not tied to any genre in specific.  You can make just about any 2D game with fife but it is more geared toward a RTS or RPG in just about any view style (isometric or top-down).
+It enables you to build a game using C++ or Python.
+
+It's flexible and not tied to any genre, but geared towards an RTS or RPG using an isometric or top-down view style.
 
 * [Homepage](http://www.fifengine.net)
 * [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
