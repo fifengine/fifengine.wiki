@@ -26,9 +26,6 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 * [[Engine documentation|Engine-documentation]]
 * [[Developer guidelines|Developer-guidelines]]
 
-### Archived readonly SVN repo
-To browse our **OLD** SVN repo goto our [websvn](http://fifengine.net/websvn) repo browser.  You can also checkout the old repo by typing `svn co http://fifengine.net/fifesvnrepo/trunk` if you so desire.
-
 ### Archived wiki
 Our old wiki is still available [here](http://archivewiki.fifengine.net) if you need to reference something.  Please note that all information there should be considered **_outdated_** as it is no longer maintainted.
 
