@@ -6,7 +6,7 @@ fife is a cross platform <u>game creation framework</u>.  It provides you with t
 We tried to make fife as flexible as possible so it is not tied to any genre in specific.  You can make just about any 2D game with fife but it is more geared toward a RTS or RPG in just about any view style (isometric or top-down).
 
 * [Homepage](http://www.fifengine.net)
-* [[Features]]
+* [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
 * [[Media]]
 * [[Download fife|Downloads]]
 * [[Games using fife|Games]]
