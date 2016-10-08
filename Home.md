@@ -1,8 +1,9 @@
-fife is a cross-platform 2D <u>game creation framework</u>.
+Flexible Isometric Free Engine (FIFE) is a multi-platform isometric game engine written in C++. 
+It comes with Python bindings allowing users to create games using Python as well as C++. 
+The engine is extendable and enables you to add any feature you can imagine to your project.
 
-It enables you to build a game using C++ or Python.
-
-It's flexible and not tied to any genre, but geared towards an RTS or RPG using an isometric or top-down view style.
+It's a very flexible game creation framework and not tied to any genre, 
+but geared towards an RTS or RPG using an isometric or top-down view style.
 
 * [Homepage](http://www.fifengine.net)
 * [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
