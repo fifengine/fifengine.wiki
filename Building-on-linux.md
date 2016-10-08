@@ -38,6 +38,6 @@ Once all of the [[dependencies]] have been installed properly change directory t
 
 ## Running the demos
 
-Get demos form our demos repo: https://github.com/fifengine/fifengine-demos
+Get demos from our demos repo: https://github.com/fifengine/fifengine-demos
 
 Assuming that you have successfully built fife you will be able to change directory to one of the fife demos located in `<fife>/demos/` and type: `python run.py`.
