@@ -18,7 +18,7 @@ fife depends on a multitude of external libraries.  Check out the [[dependencies
 
 ## Cmake
 
-To build fife on all platforms you need to use cmake.  See the [[scons]] wiki page for a complete listing of scons options and their descriptions.
+To build fife on all platforms you need to use cmake.
 
 ## Building fife from source
 
