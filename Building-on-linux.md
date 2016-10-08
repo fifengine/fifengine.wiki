@@ -34,7 +34,7 @@ pacman -S sdl2 boost sdl2_ttf sdl2_image libvorbis libogg openal swig python2 zl
 
 ## Building fife
 
-Once all of the [[dependencies]] have been installed properly change directory to `<fife>` and type "mkdir _build; cd _build; cmake ..".
+Once all of the [[dependencies]] have been installed properly change directory to `<fife>` and type: "mkdir _build; cd _build; cmake ..".
 
 ## Running the demos
 
