@@ -39,7 +39,7 @@ We are especially looking for:
 * [[Packagers|Help-wanted#packagers]] - We need people to help package fife on all operating systems (automate?)
 * [[Artists|Help-wanted#help-wanted]] - They are always welcome to contribute some art where it's needed
 
-Check out the [[Contributing]] article for more information!
+Check out the [Contributing](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_contributing) article for more information!
 
 ## Community
 
