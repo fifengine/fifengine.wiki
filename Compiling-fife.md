@@ -5,7 +5,7 @@
 * [Code::Blocks](http://www.codeblocks.org/)
 * [KDevelop](http://www.kdevelop.org/ KDevelop)
 * Microsoft Visual Studio [2005](http://msdn.microsoft.com/en-us/library/ms950416.aspx)/[2008](http://msdn.microsoft.com/en-us/library/aa187919.aspx)
-* [Scons](http://www.scons.org/) >= 1.2
+* [Cmake](https://cmake.org/)
 
 ### Compilers
 * [g++](http://gcc.gnu.org/)
@@ -16,9 +16,9 @@
 
 fife depends on a multitude of external libraries.  Check out the [[dependencies]] wiki page for a complete listing.
 
-## Scons
+## Cmake
 
-To build fife on all platforms you need to use scons.  See the [[scons]] wiki page for a complete listing of scons options and their descriptions.
+To build fife on all platforms you need to use cmake.  See the [[scons]] wiki page for a complete listing of scons options and their descriptions.
 
 ## Building fife from source
 
