@@ -8,15 +8,6 @@ when you are working on fife. Any fife developer should be VERY familiar with
 them before implementing any new features. If you notice any part of fife that
 does NOT comply to these philosophies please create an [issue](https://github.com/fifengine/fifengine/issues).
 
-## Coding standards
-
-We have a good set of coding standards that have been followed for some time.
-They are quite detailed and have been described in detail in the following
-documents:
-
-  * [[C++ Coding Standards|Coding-standards]]
-  * [[Python Coding Standards|Python-coding-standards]]
-
 ## Git guidelines
 
 See our [[working with git|git]] page. 
