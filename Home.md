@@ -15,7 +15,7 @@ We tried to make fife as flexible as possible so it is not tied to any genre in 
 
 ## Making a game with fife
 
-* fife manual - This project has not been kicked off yet
+* [fife manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
 * [Python Tutorials](https://github.com/fifengine/python-tutorials)
 * [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
 * [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
