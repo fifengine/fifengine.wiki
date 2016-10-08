@@ -52,12 +52,3 @@ When writing to the log you should ALWAYS use the provided log macros:
   * `FL_ERR(module, msg)`
   * `FL_PANIC(module, msg)`
 
-## Dependencies
-
-fife depends on a large number of 3rd party libraries. Unfortunately not all of the 3rd party libraries are still in active development so we have some first hand experience with this. You should try to not introduce new dependencies whenever possible by writing your own code to accomplish what the 3rd party library can do. If it's deemed to be too time consuming to roll your own code and you must use a 3rd party library you should ensure it **meets the following guidelines**:
-
-  1. Supported on most platforms (Windows, Linux and Mac OSX at a minimum)
-  2. Widely used by other projects and has an active community
-  3. Available to download as a package for most platforms
-  4. Has been in active development for a number of years
-  5. License is compatible with fife!
