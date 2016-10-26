@@ -7,9 +7,9 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 
 * [Homepage](http://www.fifengine.net)
 * [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
-* [[Media]]
+* [Media](https://fifengine.github.io/fifengine-docs/user-manual/en/#_media)
 * [[Download fife|Downloads]]
-* [[Games using fife|Games]]
+* [Games using fife](https://fifengine.github.io/fifengine-docs/user-manual/en/#_games_using_fifengine)
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md) - See [GNU Lesser General Public License v2.1 (LGPL-2.1) Explained](http://www.tldrlegal.com/l/LGPL2) for more info
 * [[FAQ]]
 
