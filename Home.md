@@ -33,12 +33,6 @@ Our old wiki is still available [here](http://archivewiki.fifengine.net) if you 
 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [open issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
 
-We are especially looking for:
-* [[Engine developers|Help-wanted#engine-developers]] - All skill levels in C++ and Python
-* [[Web designers|Help-wanted#web-designers]] - Our website needs an overhaul
-* [[Packagers|Help-wanted#packagers]] - We need people to help package fife on all operating systems (automate?)
-* [[Artists|Help-wanted#help-wanted]] - They are always welcome to contribute some art where it's needed
-
 Check out the [Contributing](https://fifengine.github.io/fifengine-docs/developer-manual/en/#_contributing) article for more information!
 
 ## Community
