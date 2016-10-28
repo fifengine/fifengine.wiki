@@ -18,8 +18,8 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * Documentation
   - [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
   - [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
-* [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md) - See [GNU Lesser General Public License v2.1 (LGPL-2.1) Explained](http://www.tldrlegal.com/l/LGPL2) for more info
-* [[FAQ]]
+* [License](https://fifengine.github.io/fifengine-docs/user-manual/en/#_license)
+* [FAQ](https://fifengine.github.io/fifengine-docs/faq/)
 
 ### Archived wiki
 Our old wiki is still available [here](http://archivewiki.fifengine.net) if you need to reference something.  Please note that all information there should be considered **_outdated_** as it is no longer maintainted.
