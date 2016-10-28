@@ -7,7 +7,7 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 
 * [Homepage](http://www.fifengine.net)
 * [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
-* [Media](https://fifengine.github.io/fifengine-docs/user-manual/en/#_media)
+* [Screenshots and Videos](https://fifengine.github.io/fifengine-docs/user-manual/en/#_media)
 * [[Downloads|Downloads]]
 * [Games using fife](https://fifengine.github.io/fifengine-docs/user-manual/en/#_games_using_fifengine)
 * Demos and Tutorials
