@@ -8,23 +8,17 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * [Homepage](http://www.fifengine.net)
 * [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
 * [Media](https://fifengine.github.io/fifengine-docs/user-manual/en/#_media)
-* [[Download fife|Downloads]]
+* [[Downloads|Downloads]]
+* Documentation
+  - [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
+  - [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
 * [Games using fife](https://fifengine.github.io/fifengine-docs/user-manual/en/#_games_using_fifengine)
+* Demos and Tutorials
+  * [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
+  * [Python Tutorials](https://github.com/fifengine/python-tutorials)
+  * [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md) - See [GNU Lesser General Public License v2.1 (LGPL-2.1) Explained](http://www.tldrlegal.com/l/LGPL2) for more info
 * [[FAQ]]
-
-## Making a game with fife
-
-* [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
-* [Python Tutorials](https://github.com/fifengine/python-tutorials)
-* [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
-* [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
-
-## Guides and information for developers
-* [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
-* [[Working with git|git]]
-* [[Compiling fife|Compiling-fife]]
-* [[Developer guidelines|Developer-guidelines]]
 
 ### Archived wiki
 Our old wiki is still available [here](http://archivewiki.fifengine.net) if you need to reference something.  Please note that all information there should be considered **_outdated_** as it is no longer maintainted.
