@@ -9,14 +9,14 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * [Features](https://fifengine.github.io/fifengine-docs/user-manual/en/#_features)
 * [Media](https://fifengine.github.io/fifengine-docs/user-manual/en/#_media)
 * [[Downloads|Downloads]]
-* Documentation
-  - [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
-  - [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
 * [Games using fife](https://fifengine.github.io/fifengine-docs/user-manual/en/#_games_using_fifengine)
 * Demos and Tutorials
   * [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
   * [Python Tutorials](https://github.com/fifengine/python-tutorials)
   * [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
+* Documentation
+  - [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
+  - [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md) - See [GNU Lesser General Public License v2.1 (LGPL-2.1) Explained](http://www.tldrlegal.com/l/LGPL2) for more info
 * [[FAQ]]
 
