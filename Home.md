@@ -13,7 +13,7 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * Demos and Tutorials
   * [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
   * [Python Tutorials](https://github.com/fifengine/python-tutorials)
-  * [Python Demos]https://github.com/fifengine/fifengine-demos
+  * [Python Demos](https://github.com/fifengine/fifengine-demos)
   * [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
 * Documentation
   - [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
