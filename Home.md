@@ -15,15 +15,15 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 
 ## Making a game with fife
 
-* [fife manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
+* [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
 * [Python Tutorials](https://github.com/fifengine/python-tutorials)
 * [C++ Tutorials](https://github.com/fifengine/cpp-tutorials)
 * [FIFErpg](http://fife-rpg.github.com/) - FIFErpg is a framework for creating games utilizing a component-based entity system
 
 ## Guides and information for developers
+* [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
 * [[Working with git|git]]
 * [[Compiling fife|Compiling-fife]]
-* [[Engine documentation|Engine-documentation]]
 * [[Developer guidelines|Developer-guidelines]]
 
 ### Archived wiki
