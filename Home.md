@@ -18,6 +18,8 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * Documentation
   - [Fife User-Manual](https://fifengine.github.io/fifengine-docs/user-manual/en/)
   - [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
+  - [Fife C++ API Documentation](http://www.ragingreality.com/doxygen/)
+  - [Fife Python API Documentation](http://www.ragingreality.com/epydoc/)
 * [License](https://fifengine.github.io/fifengine-docs/user-manual/en/#_license)
 * [FAQ](https://fifengine.github.io/fifengine-docs/faq/)
 
