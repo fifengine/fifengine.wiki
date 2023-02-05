@@ -23,9 +23,6 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * [License](https://fifengine.github.io/fifengine-docs/user-manual/en/#_license)
 * [FAQ](https://fifengine.github.io/fifengine-docs/faq/)
 
-### Archived wiki
-Our old wiki is still available [here](http://archivewiki.fifengine.net) if you need to reference something.  Please note that all information there should be considered **_outdated_** as it is no longer maintainted.
-
 ## Contributing (we _need_ your help!)
 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [open issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
