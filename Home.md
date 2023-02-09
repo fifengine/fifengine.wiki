@@ -32,7 +32,8 @@ Check out the [Contributing](https://fifengine.github.io/fifengine-docs/develope
 ## Community
 
 So you would like to ask a question, chat or just yell at us for something?  We use several forms of communication for you to do just that:
-*  [IRC](http://irc.fifengine.net) - #fife on irc.freenode.net
-*  [Forums](http://forums.fifengine.net) - Community and developer forums
+*  IRC - #fife on irc.freenode.net (Freenode is down.  Moved to discord)
+*  Forums - Community and developer forums (Forums are down)
+*  [Discord Invite](https://discord.gg/dYpF8Rtg2e) - Discord Server (NEW!)
 
 Generally if we are working on fife we will log into [IRC](http://irc.fifengine.net) and hang out there.  Feel free to stop by and say hi!
