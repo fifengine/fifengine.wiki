@@ -36,4 +36,4 @@ So you would like to ask a question, chat or just yell at us for something?  We 
 *  Forums - Community and developer forums (Forums are down)
 *  [Discord Invite](https://discord.gg/dYpF8Rtg2e) - Discord Server (NEW!)
 
-Generally if we are working on fife we will log into [IRC](http://irc.fifengine.net) and hang out there.  Feel free to stop by and say hi!
+The Discord server is new so please join and lets get this community going again!
