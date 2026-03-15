@@ -21,7 +21,7 @@
 
 ## eventchannel
 
-**prock - April 12th, 2013** - As a general statement filenames are wrong.  `ec_` should be stripped.  Also there are a lot of non standard member variable names.  Variable alignments when defining should also be reviewed for pretty much every file in eventchannel.  Member variables need to be documented properly.
+**prock - April 12th, 2013** - Also there are a lot of non standard member variable names.  Variable alignments when defining should also be reviewed for pretty much every file in eventchannel.  Member variables need to be documented properly.
 
 **prock - April 12th, 2013** - In `EventManager` we do some odd things with keyboard input.  Take a look at `processKeyEvent()` and you'll see why.  We had an issue with this come up recently.  This is also why `KeyFilter` exists it seems. 
 
@@ -51,7 +51,6 @@
 **prock - April 12th, 2013**
 * Filenames should not have underscores
 * Member variables need to be aligned
-* Use of boost::scoped_ptr<> in `SoundDecoderOgg` should be reviewed
 
 ### map
 ### video
