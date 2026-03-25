@@ -20,6 +20,7 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
   - [Fife Developer-Manual](https://fifengine.github.io/fifengine-docs/developer-manual/en/)
   - [Fife C++ API Documentation](https://fifengine.github.io/fifengine/api/)
   - [Fife Python API Documentation](https://fifengine.github.io/fifengine/api/python)
+  - [FifeGUI C++ API Documentation](https://fifengine.github.io/fifechan/api)
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
 * [FAQ](https://fifengine.github.io/fifengine-docs/faq/)
 
