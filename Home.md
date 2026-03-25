@@ -23,7 +23,7 @@ but geared towards an RTS or RPG using an isometric or top-down view style.
 * [License](https://github.com/fifengine/fifengine/blob/master/LICENSE.md)
 * [FAQ](https://fifengine.github.io/fifengine-docs/faq/)
 
-## Contributing (we _need_ your help!)
+## Contributing
 
 Interested in fife and want to help out?  Do you see something that needs improving?  Better yet, do you have a solution to one of our [open issues](https://github.com/fifengine/fifengine/issues)?  We have great need in all sorts of areas in fife and would graciously accept any contributions you have to offer!
 
